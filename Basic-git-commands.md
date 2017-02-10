@@ -7,6 +7,8 @@ git commit file1.txt
 <...>  
 git -am "message" file1.txt  
 git log  
+<...>  
+Rolling back: git checkout <sha>  
 
 ### Clone the entire base
 git clone <https://bla>  
