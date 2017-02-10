@@ -1,10 +1,12 @@
-### Base
+## Very basic
+### Adding a file
 git status  
 git add file.txt  
 git -m "Message" file1.txt  
 git commit file1.txt  
 <...>  
 git -am "message" file1.txt  
+git log  
 
 ### Clone the entire base
 git clone <https://bla>  
@@ -15,4 +17,12 @@ git push orign master
 ### Clone only the diff
 <edit ailleurs>  
 git pull <https://bla>  
+
+## Branching
+### Very basic
+Display: git branch  
+Create branch: git branch mybranch  
+git branch  
+git checkout mybranch  
+bit branch  
 
