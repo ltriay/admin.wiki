@@ -31,3 +31,6 @@ git branch
 ### Merging
 git checkout \<main branch to modify\>  
 git merge \<branch to add to the main branch\>  
+\<edit file\>
+git commit
+
