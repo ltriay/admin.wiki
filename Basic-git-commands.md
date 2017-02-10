@@ -38,4 +38,8 @@ git commit
 git blame  
 git show 
 
-
+## Do not add some files
+vi .gitignore  
+\<list 1 file per line\>  
+\<add or don't add .gitignore\>  
+\<rep1/rep2/myfile\>  
