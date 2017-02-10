@@ -34,3 +34,8 @@ git merge \<branch to add to the main branch\>
 \<edit file\>
 git commit
 
+## Info about modif
+git blame  
+git show 
+
+
