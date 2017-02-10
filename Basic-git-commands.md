@@ -29,5 +29,5 @@ git checkout mybranch
 git branch  
 
 ### Merging
-git checkout \<branch to modify\>  
-git merge \<branch to add\>  
+git checkout \<main branch to modify\>  
+git merge \<branch to add to the main branch\>  
