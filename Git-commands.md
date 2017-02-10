@@ -1,4 +1,5 @@
 ### Base
+git status  
 git add file.txt  
 git -m "Message" file1.txt  
 git commit file1.txt  
