@@ -4,21 +4,21 @@ git status
 git add file.txt  
 git -m "Message" file1.txt  
 git commit file1.txt  
-<...>  
+\<...\>  
 git -am "message" file1.txt  
 git log  
-<...>  
-Rolling back: git checkout <sha>  
+\<...\>  
+Rolling back: git checkout \<sha\>  
 
 ### Clone the entire base
-git clone <https://bla>  
-<edit>  
+git clone \<https://bla\>  
+\<edit\>  
 ### Push the modifications
 git push orign master  
 
 ### Clone only the diff
-<edit ailleurs>  
-git pull <https://bla>  
+\<edit ailleurs\>  
+git pull \<https://bla\>  
 
 ## Branching
 ### Very basic
@@ -29,5 +29,5 @@ git checkout mybranch
 git branch  
 
 ### Merging
-git checkout <branch to modify>  
-git merge <branch to add>  
+git checkout \<branch to modify\>  
+git merge \<branch to add\>  
