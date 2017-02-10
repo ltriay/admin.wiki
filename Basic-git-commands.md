@@ -26,5 +26,8 @@ Display: git branch
 Create branch: git branch mybranch  
 git branch  
 git checkout mybranch  
-bit branch  
+git branch  
 
+### Merging
+git checkout <branch to modify>  
+git merge <branch to add>  
