@@ -43,3 +43,10 @@ vi .gitignore
 \<list 1 file per line\>  
 \<add or don't add .gitignore\>  
 \<rep1/rep2/myfile\>  
+
+## Avoid unnecessary commits
+git stach 
+\< work an the current unmodified version\>
+git commit -am "Changes" \<do not forget !\>
+git stach pop \<remove any temporary changes or use git\> stach apply \<keep the changes\>
+\<back again on the unfinished work version\>
